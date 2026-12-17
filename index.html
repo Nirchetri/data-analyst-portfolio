@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nikhil Chetry — Data Analyst Portfolio</title>
+<meta name="description" content="Navi Mumbai–based data analyst Nikhil Chetry shares his Python and SQL customer churn analysis, interactive charts, development experience and résumé.">
+<meta name="theme-color" content="#050911">
+<link rel="icon" href="mark.svg"><link rel="preload" as="font" href="fonts/Bold.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css"><script src="projects.js" defer></script><script src="portfolio.js" defer></script><script src="flow.js" defer></script>
+<link rel="stylesheet" href="profile.css">
+<script src="cleaning.js" defer></script>
+<link rel="stylesheet" href="credentials.css">
+<script src="credentials.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s8-8 8-13a8 8 0 1 0-16 0c0 5 8 13 8 13Z"/><circle cx="12" cy="9" r="3"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6C5.6.6.5 5.8.5 12.1c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1.1 1.7 2.7 1.2 3.4.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.2 4.9 18.2 5.2 18.2 5.2c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.1v3.2c0 .4.2.7.8.6 4.5-1.5 7.8-5.8 7.8-10.9C23.6 5.8 18.4.6 12 .6Z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5ZM4.7 9H8v10H4.7zm1.65-5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8Zm3.7 5h3.1v1.39c.5-.86 1.47-1.69 3.13-1.69 3.26 0 3.75 2.1 3.75 4.85V19h-3.28v-4.85c0-1.2-.02-2.62-1.64-2.62-1.68 0-1.79 1.4-1.79 2.54V19h-3.27Z"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5Zm0 0v6h5M9 12h6m-6 4h4"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5q0-2 2-2h9q2 0 2 2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap flex">
+<a class="brand" href="#home"><span class="headshot"><img src="art/nikhil-portrait.webp" alt="" width="960" height="1280"></span>Nikhil Chetry</a>
+<nav aria-label="Main" id="nav"><a href="#home" class="current">Home</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#about">About</a></nav>
+<a class="btn headbtn" href="#contact"><svg><use href="#mail"/></svg>Get in touch</a>
+<button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main id="main">
+<section id="home"><div class="wrap hero">
+<div class="intro">
+<div class="availability"><i></i>Open to work</div>
+<h1>Nikhil Chetry<span>Data Analyst</span></h1>
+<p>I use SQL and Python to explore customer behavior and Power BI to show teams where to focus their retention efforts.</p>
+<div class="actions"><a href="#projects" class="btn primary"><svg><use href="#grid"/></svg>View projects</a><a class="btn" href="Nikhil_Chetry_Data_Analyst.pdf" download><svg><use href="#down"/></svg>Download résumé</a></div>
+<div class="links">
+<a href="https://www.linkedin.com/in/nikhil-chetry/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#in"/></svg></a>
+<a href="https://github.com/Nirchetri" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#git"/></svg></a>
+<a href="mailto:nikhilchetry942@gmail.com" aria-label="Email Nikhil"><svg><use href="#mail"/></svg></a>
+<span><svg><use href="#pin"/></svg>Navi Mumbai, India</span>
+</div>
+</div>
+<div class="scene" aria-label="Interactive 3D ETL pipeline" role="group">
+<canvas id="flow" aria-hidden="true"></canvas>
+<button class="station s0" data-stage="0" aria-label="Extract. See how I loaded data from SQLite"><img src="art/database.webp" alt="" width="700" height="700"><span>Extract</span></button>
+<button class="station s1" data-stage="1" aria-label="Transform. See how I cleaned and joined the data"><img src="art/transform.webp" alt="" width="700" height="700"><span>Transform</span></button>
+<button class="station s2" data-stage="2" aria-label="Load. See how I exported the data"><img src="art/bars.webp" alt="" width="700" height="700"><span>Load</span></button>
+<button class="pause" aria-label="Pause animation" title="Pause animation"><svg viewBox="0 0 24 24"><path d="M8 6v12M16 6v12" stroke-width="3"/></svg></button>
+</div>
+</div></section>
+<div class="stack" role="group" aria-label="Analytics tools">
+<div class="tool-window"><div class="tools">
+<div><svg viewBox="0 0 40 40" fill="#329bf9"><ellipse cx="20" cy="8" rx="14" ry="6"/><path d="M6 12.2c6 5.3 22 5.3 28 0v7c-2 7-26 7-28 0zm0 11c6 5.3 22 5.3 28 0v7c-2 7-26 7-28 0z"/></svg>SQL</div>
+<div><svg viewBox="0 0 40 40"><path fill="#4288c5" d="M19 2c-8 0-9 2-9 6v4h10v2H6c-5 0-6 12-1 14h4v-4c0-3 2-5 6-5h10c3 0 5-2 5-5V8c0-4-4-6-11-6"/><path fill="#ffd34f" d="M21 38c8 0 9-2 9-6v-4H20v-2h14c5 0 6-12 1-14h-4v4c0 3-2 5-6 5H15c-3 0-5 2-5 5v6c0 4 4 6 11 6"/><circle cx="15" cy="8" r="1.8" fill="white"/><circle cx="25" cy="32" r="1.8" fill="white"/></svg>Python</div>
+<div><svg viewBox="0 0 40 40"><rect x="23" y="2" width="11" height="35" rx="2" fill="#ffda55"/><rect x="14" y="11" width="11" height="26" rx="2" fill="#f6bd02"/><rect x="5" y="20" width="11" height="17" rx="2" fill="#d89402"/></svg>Power BI</div>
+<div><svg viewBox="0 0 40 40"><rect x="10" y="3" width="28" height="34" rx="2" fill="#148450"/><path fill="#2abe79" d="M11 4h26v8H11z"/><path fill="#0d633c" d="M10 28h28v8H10z"/><path fill="#044827" opacity=".48" d="M24 3h14v33H24z"/><rect x="1" y="10" width="21" height="21" rx="2" fill="#107544"/><path stroke="#fff" stroke-width="3" d="M7.5 14.5l8 12m0-12-8 12"/></svg>Excel</div>
+<div><svg viewBox="0 0 40 40" stroke-width="2.6"><path stroke="#459cdb" d="M13 20h14m-7-7v14M2 20h8m-4-4v8m24-4h8m-4-4v8"/><path stroke="#df6630" d="M15 5h10m-5-5v10m-5 25h10m-5-5v10"/><path stroke="#f4a42c" d="M4 10h11M9.5 4.5v11M25 30h11m-5.5-5.5v11"/><path stroke="#6884bc" d="M25 10h11M30.5 4.5v11M4 30h11M9.5 24.5v11"/></svg>Tableau</div>
+<div><svg viewBox="0 0 40 40"><path fill="#4387ef" d="M10 3h20l10 17-10 17H10L0 20z"/><circle cx="19" cy="19" r="9" fill="#295cc3" stroke="white" stroke-width="2"/><path stroke="white" stroke-width="2.6" d="m25 25 6 6"/><path stroke="white" stroke-width="2" d="M15 22v-5m4 7V14m4 8v-4"/></svg>BigQuery</div>
+</div></div>
+<button class="tool-toggle" type="button" title="Pause scrolling" aria-label="Pause scrolling">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="3" d="M8 6v12M16 6v12"/></svg>
+</button>
+</div>
+<section id="projects" class="wrap section">
+<h2>Featured projects</h2>
+<div id="project-list">
+<article class="feature">
+<div class="details"><div class="eyebrow">Customer analytics</div>
+<h3>Customer churn analysis</h3>
+<p>The Basic plan had just five of 21 customers, yet it accounted for half of all cancellations. I compared plans and billing cycles to see where a retention team could start.</p>
+<div class="tags"><span>Python</span><span>SQLite</span><span>pandas</span><span>Seaborn</span></div>
+<button data-open="case" class="btn primary"><svg><use href="#doc"/></svg>View case study</button></div>
+<div class="dashboard">
+<div class="flex"><strong>Plan comparison</strong><div class="switch" aria-label="Metric" role="group"><button aria-pressed="true">Churn</button><button aria-pressed="false">Retention</button></div></div>
+<div class="stat"><strong id="rate">28.6%</strong><span id="count">6 of 21 customers churned</span></div>
+<div id="bars" aria-live="polite"></div>
+</div>
+</article>
+</div>
+</section>
+<section class="wrap section" id="process">
+<div class="eyebrow">Interactive walkthrough</div>
+<h2>From raw records to a chart</h2>
+<p class="description">A repeated customer ID can inflate a cancellation count. Follow a sample dataset through the checks I use before building a chart.</p>
+<div class="walk">
+<div class="phases" aria-label="Jump to a stage" role="group">
+<button aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></svg>Inspect<span> records</span></button>
+<button aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 4h18v3l-7 7v5l-4 2v-7L3 7z"/></svg><span>Remove duplicates</span><b>Clean</b></button>
+<button aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg>Visualize</button>
+</div>
+<canvas id="cleaning" role="img" aria-label="Two repeated IDs in eight example cancellation rows are removed. Six unique cancellations form a bar chart, with three on Basic, two on Standard and one on Premium."></canvas>
+<div class="readout"><strong id="step-name"></strong><span id="what-changed"></span></div>
+<div class="controls">
+<button id="playDemo" title="Pause walkthrough" aria-label="Pause walkthrough"><svg viewBox="0 0 24 24"><path stroke-width="3" d="M8 6v12M16 6v12"/></svg></button>
+<input type="range" id="seek" aria-label="Walkthrough timeline" min="0" max="1600" value="0" step="1">
+<button id="restart" title="Replay walkthrough" aria-label="Replay walkthrough"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 1.8 7"/></svg></button>
+</div>
+</div>
+<p class="method-note">The IDs and two duplicate rows are illustrative. The final plan counts come from my churn analysis. In the notebook, I counted each customer’s support tickets before keeping the latest one for the join.</p>
+</section>
+<section class="wrap section" id="experience">
+<h2>Experience</h2>
+<div class="job"><div><div class="eyebrow">Aug 2023 – Jul 2024 &nbsp; / &nbsp; Remote</div>
+<h3>Freelance Front-End Developer</h3>
+<p>I built responsive websites for LinkKiwi and Oblique75 Consulting. I worked directly with clients to define requirements, build reusable components, and test layouts across browsers and devices.</p>
+<p>Client feedback shaped how I design dashboards today. I start by asking which decision the person using the dashboard needs to make.</p>
+<div class="tags"><span>React</span><span>JavaScript</span><span>Responsive design</span></div></div>
+<a class="client" href="https://linkkiwi.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the LinkKiwi client website, opens in a new tab">
+<img src="art/links.webp" width="1040" height="760" alt="" loading="lazy">
+<span class="eyebrow">Client website</span><strong>LinkKiwi</strong><span class="siteurl"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>linkkiwi.com</span>
+</a></div>
+</section>
+<section class="wrap section" id="skills"><h2>Technical skills</h2>
+<div class="rows"><div><h3>Querying &amp; preparation</h3><p>SQL, MySQL, SQLite, BigQuery, Excel pivot tables and lookups, Google Sheets</p></div>
+<div><h3>Exploratory analysis</h3><p>Python, pandas, NumPy, Jupyter Notebook, data cleaning and customer segmentation</p></div>
+<div><h3>Visualization &amp; reporting</h3><p>Power BI, Tableau fundamentals, Matplotlib, Seaborn, dashboards and KPI reporting</p></div>
+<div><h3>Web development</h3><p>React, JavaScript, TypeScript, HTML, CSS, MongoDB and Git</p></div></div>
+</section>
+<section class="wrap section" id="certificates" aria-labelledby="credentialsTitle">
+<h2 id="credentialsTitle">Certifications &amp; achievements</h2>
+<div class="gallery">
+<article class="credential" data-key="google-data-analytics">
+<button class="paper" aria-label="Preview Google Data Analytics" aria-haspopup="dialog"><img loading="lazy" src="credentials/google-data-analytics-small.jpg" alt="" width="620" height="480"></button>
+<div class="certificate-info">
+<span class="kind">Professional certificate</span>
+<h3>Google Data Analytics</h3>
+<p class="provider">Google · Coursera</p>
+<time datetime="2026-08-16">16 August 2026</time>
+<div class="certificate-actions"><button class="preview" aria-haspopup="dialog" aria-label="View Google Data Analytics certificate">View certificate</button><a class="verify" href="https://coursera.org/verify/professional-cert/VXYYTTIBNVVD" target="_blank" rel="noopener noreferrer">Verify credential</a></div>
+</div></article>
+<article class="credential" data-key="sql-capstone">
+<button class="paper" aria-label="Preview SQL for Data Science Capstone Project" aria-haspopup="dialog"><img loading="lazy" src="credentials/sql-capstone-small.jpg" alt="" width="620" height="480"></button>
+<div class="certificate-info">
+<span class="kind">Course certificate</span>
+<h3>SQL for Data Science Capstone Project</h3>
+<p class="provider">University of California, Davis · Coursera</p>
+<time datetime="2026-11-03">3 November 2026</time>
+<div class="certificate-actions"><button class="preview" aria-haspopup="dialog" aria-label="View SQL for Data Science Capstone Project certificate">View certificate</button><a class="verify" href="https://coursera.org/verify/YS30QC4SXXUR" target="_blank" rel="noopener noreferrer">Verify credential</a></div>
+</div></article>
+<article class="credential" data-key="tata-data-visualisation">
+<button class="paper" aria-label="Preview Data Visualisation: Empowering Business with Effective Insights" aria-haspopup="dialog"><img loading="lazy" src="credentials/tata-data-visualisation-small.jpg" alt="" width="620" height="438"></button>
+<div class="certificate-info">
+<span class="kind">Job simulation</span>
+<h3>Data Visualisation: Empowering Business with Effective Insights</h3>
+<p class="provider">Tata · Forage</p>
+<time datetime="2026-08-31">31 August 2026</time>
+<div class="certificate-actions"><button class="preview" aria-haspopup="dialog" aria-label="View Data Visualisation: Empowering Business with Effective Insights certificate">View certificate</button><a class="verify" href="credentials/tata-data-visualisation.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+</div></article>
+<article class="credential" data-key="research-methodologies">
+<button class="paper" aria-label="Preview Research Methodologies" aria-haspopup="dialog"><img loading="lazy" src="credentials/research-methodologies-small.jpg" alt="" width="620" height="480"></button>
+<div class="certificate-info">
+<span class="kind">Course certificate</span>
+<h3>Research Methodologies</h3>
+<p class="provider">Queen Mary University of London · Coursera</p>
+<time datetime="2026-10-30">30 October 2026</time>
+<div class="certificate-actions"><button class="preview" aria-haspopup="dialog" aria-label="View Research Methodologies certificate">View certificate</button><a class="verify" href="https://coursera.org/verify/73G16T5O7P4Z" target="_blank" rel="noopener noreferrer">Verify credential</a></div>
+</div></article>
+</div></section>
+<section class="wrap section split" id="about">
+<div class="portrait"><img src="art/nikhil-portrait.webp" alt="Nikhil Chetry wearing a dark blazer and a light pink shirt" width="960" height="1280" loading="lazy"></div>
+<div><h2>About me</h2>
+<p class="lead">I’m an aspiring data analyst focused on customer behavior and retention.</p>
+<p>During my B.Sc. in Computer Science, I explored full-stack development with the MERN stack and worked as a freelance front-end developer. Building websites for clients sparked my interest in what brings users back and why they leave.</p>
+<p>That interest led me to data analytics. In my customer churn project, I used SQL and Python to compare subscription plans and found that Basic customers accounted for half of all cancellations in the sample.</p>
+<p>I’m currently pursuing an MCA at Manipal University Jaipur and seeking an entry-level data analyst role.</p>
+<div class="rows education">
+
+<div><h3>Master of Computer Applications</h3><p>Manipal University Jaipur · Online, in progress</p></div>
+<div><h3>B.Sc. in Computer Science</h3><p>MGM’s College of Computer Science &amp; Technology · 2022–2025 · CGPA 8.50/10</p></div>
+</div></div>
+</section>
+<section id="contact"><div class="wrap"><div class="availability"><i></i>Open to work</div><h2>Get in touch</h2><p>Hiring a data analyst or curious about my work? I’d love to hear from you.</p>
+<div class="contact-info"><a href="mailto:nikhilchetry942@gmail.com">nikhilchetry942@gmail.com</a><button id="copyEmail" title="Copy email" aria-label="Copy email"><svg><use href="#copy"/></svg></button><span role="status"></span></div>
+</div></section></main>
+<footer class="wrap flex"><span>© 2026 Nikhil Chetry</span><div><a href="https://www.linkedin.com/in/nikhil-chetry/">LinkedIn</a><a href="https://github.com/Nirchetri">GitHub</a><a href="#home">Back to top</a></div></footer>
+<dialog id="case" aria-labelledby="caseTitle">
+<div class="modal"><button class="close" aria-label="Close case study">×</button>
+<div class="eyebrow">Jupyter Notebook &nbsp; / &nbsp; Case study</div>
+<h2 id="caseTitle">Customer churn analysis</h2>
+<p class="lead">Three of the six cancellations came from Basic, even though only five customers were on that plan.</p>
+<h3>Who cancelled?</h3>
+<table><thead><tr><th>Plan</th><th>Customers</th><th>Cancelled</th><th>Churn</th></tr></thead><tbody><tr><td>Basic</td><td>5</td><td>3</td><td>60.0%</td></tr><tr><td>Standard</td><td>9</td><td>2</td><td>22.2%</td></tr><tr><td>Premium</td><td>7</td><td>1</td><td>14.3%</td></tr><tr><th>Overall</th><th>21</th><th>6</th><th>28.6%</th></tr></tbody></table>
+<p>Monthly subscribers also had higher churn than annual subscribers in this sample, at 55.6% versus 8.3%.</p>
+<h3>How I prepared the data</h3>
+<p>I imported customer, subscription, and support tables from SQLite into pandas. Some customers had multiple support tickets. Joining them directly would have counted those customers more than once.</p>
+<p>I counted complaints per customer, kept the latest ticket, then joined the three tables on customer ID. I flagged cancellations and used Matplotlib and Seaborn to explore trends across plans and dates.</p>
+<details><summary>View Python from my notebook</summary><pre><code>df_db_support['complaint_count'] = (
+    df_db_support.groupby('customerid')['customerid']
+    .transform('count')
+)
+df_db_support = (
+    df_db_support.sort_values('complaint_date')
+    .drop_duplicates('customerid', keep='last')
+)
+
+df = (df_db_subscription
+    .merge(df_db_customer, on='customerid', how='left')
+    .merge(df_db_support, on='customerid', how='left'))
+
+churn_by_plan = (
+    df.groupby('plan_type')['churn_flag']
+    .mean().mul(100).round(2)
+    .reset_index(name='churn_rate_pct')
+)</code></pre></details>
+<h3>What I’d recommend</h3>
+<p>Start by reviewing exit feedback and billing changes for Basic customers. Prioritize outreach to high-risk accounts with unresolved complaints, then measure cancellations at the next renewal.</p>
+<p class="note">With only five Basic customers, one cancellation changes the rate by 20 percentage points. I’d check a larger sample before attributing cancellations to pricing or changing a plan.</p>
+</div></dialog>
+<dialog id="pipeline" aria-labelledby="stepTitle"><div class="modal"><button class="close" aria-label="Close pipeline">×</button><div class="eyebrow">Churn analysis &nbsp; / &nbsp; ETL pipeline</div><h2 id="stepTitle"></h2><p id="explain"></p><pre><code id="snippet"></code></pre><div class="switch" role="group" aria-label="Pipeline stage"><button>Extract</button><button>Transform</button><button>Load</button></div></div></dialog>
+<dialog id="credentialViewer" aria-labelledby="credentialHeading">
+<div class="certificate-modal">
+<div class="certificate-top"><h2 id="credentialHeading"></h2><button class="close" aria-label="Close certificate" autofocus>×</button></div>
+<div class="full-paper"><img id="largeCertificate" alt=""></div>
+<div class="certificate-bottom">
+<div class="certificate-caption"><strong></strong><span></span></div>
+<div class="document-links"><a class="btn" id="originalCertificate" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Open PDF</a>
+<a class="btn primary" id="verifyCertificate" target="_blank" rel="noopener noreferrer">Verify credential</a></div>
+</div>
+</div></dialog>
+</body></html>
